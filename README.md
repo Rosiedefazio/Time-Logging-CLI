@@ -1,1 +1,1 @@
-Because, tracking time is needed by people who dont seem to do any work 
+Because, tracking time is needed by people to "justify the value of my work"
