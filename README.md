@@ -1,1 +1,1 @@
-Because, tracking time is needed by people to "justify the value of my work"
+Have you ever wondered how to log your time and then do detailed analytics on it? if so, this is the repo for you! using a CLI log your activities and let the program do the rest. Useful for end of month/ end of year reviews. Also useful if you are meticulous and obsessive. Instructions will be coming soon. 
